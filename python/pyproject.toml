@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "nbrain-gcc-customs"
+version = "1.0.0"
+description = "MENA Cross-Border Customs, Saudi FASAH/SABER, GCC 12-Digit HS Landed Cost, Egypt Nafeza ACID & ISO 6346 Container SDK by NBrain."
+readme = "../README.md"
+license = {text = "MIT"}
+requires-python = ">=3.9"
+authors = [{name = "Eng. Nadeem Mohamed Badr El-Din", email = "hi@nadeembadr.com"}]
+keywords = ["customs", "fasah", "saber", "zatca", "nafeza", "acid", "iso6346", "hs-code", "nbrain"]

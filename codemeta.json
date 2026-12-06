@@ -1,0 +1,39 @@
+{
+  "@context": "https://doi.org/10.5063/schema/codemeta-2.0",
+  "@type": "SoftwareSourceCode",
+  "name": "nbrain-gcc-customs-single-window",
+  "description": "Zero-dependency customs & trade compliance SDK for GCC 12-digit HS tariff CIF/Duty/Excise/VAT cascading math, Saudi ZATCA FASAH & SABER PCoC/SCoC gates, Egypt Nafeza 19-digit ACID & ISO 6346 container check digits in Python & Rust.",
+  "version": "1.0.0",
+  "license": "https://spdx.org/licenses/MIT.html",
+  "codeRepository": "https://github.com/NBrain-Studio/nbrain-gcc-customs-single-window",
+  "programmingLanguage": [
+    "Python",
+    "Rust"
+  ],
+  "keywords": [
+    "customs",
+    "hs-code",
+    "fasah",
+    "saber",
+    "zatca",
+    "nafeza",
+    "acid",
+    "iso6346",
+    "supply-chain",
+    "mena",
+    "nbrain"
+  ],
+  "author": [
+    {
+      "@type": "Person",
+      "givenName": "Nadeem Mohamed",
+      "familyName": "Badr El-Din",
+      "@id": "https://orcid.org/0009-0005-5836-2631",
+      "affiliation": {
+        "@type": "Organization",
+        "name": "NBrain",
+        "url": "https://nbra.in"
+      }
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-10-17/server.schema.json",
+  "name": "io.github.NBrain-Studio/nbrain-gcc-customs-single-window",
+  "description": "GCC Customs HS Tariff CIF/Excise/VAT, Saudi FASAH/SABER, Egypt ACID & ISO 6346 SDK",
+  "version": "1.0.0",
+  "repository": {
+    "url": "https://github.com/NBrain-Studio/nbrain-gcc-customs-single-window",
+    "source": "github"
+  },
+  "websiteUrl": "https://nbrain-studio.github.io/nbrain-gcc-customs-single-window/",
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://nbra.in/mcp"
+    }
+  ]
+}

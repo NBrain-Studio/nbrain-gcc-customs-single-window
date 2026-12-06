@@ -1,0 +1,19 @@
+{
+  "projectTitle": "nbrain-gcc-customs-single-window: MENA Cross-Border Customs, FASAH/SABER, Egypt Nafeza ACID & ISO 6346 Container SDK",
+  "description": "Zero-dependency customs & trade compliance SDK for GCC 12-digit HS tariff CIF/Duty/Excise/VAT cascading math, Saudi ZATCA FASAH & SABER PCoC/SCoC gates, Egypt Nafeza 19-digit ACID & ISO 6346 container check digits in Python & Rust.",
+  "folders": [
+    "python",
+    "js",
+    "src",
+    "php",
+    "dotnet",
+    "tests"
+  ],
+  "excludeFolders": [
+    "node_modules",
+    "target",
+    "vendor",
+    "bin",
+    "obj"
+  ]
+}

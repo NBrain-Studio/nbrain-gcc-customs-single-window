@@ -1,0 +1,7 @@
+[package]
+name = "nbrain-gcc-customs"
+version = "1.0.0"
+edition = "2021"
+license = "MIT"
+description = "Zero-dependency MENA Cross-Border Customs, Saudi FASAH/SABER, Egypt Nafeza ACID & ISO 6346 Container SDK by NBrain"
+repository = "https://github.com/NBrain-Studio/nbrain-gcc-customs-single-window"
